@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ابحث عن بندق</title>
+    <script>
+        sol = parseInt(Math.random()*16) + 1
+        NumberOfTring = 7;
+        win = false
+        function change(cur_img)
+        {
+            if(NumberOfTring == 0 || win)
+                return
+            if(cur_img.id == sol)
+            {
+                cur_img.src = "img/win.jpeg"
+                document.getElementById("result").innerHTML = "Winner"
+                win = true
+            }
+            else
+            {
+                cur_img.src = "img/dong.jpeg"
+                NumberOfTring--;
+                document.getElementById("result").innerHTML = NumberOfTring
+                if(NumberOfTring==0)
+                {
+                    document.getElementById("result").innerHTML = "Losser"
+                }
+            }
+        }
+    </script>
+</head>
+<body>
+    <center>
+        <img id = "1" src="img\Thank.gif" width="100" height="100" onclick="change(this)">
+        <img id = "2" src="img\Thank.gif" width="100" height="100" onclick="change(this)">
+        <img id = "3" src="img\Thank.gif" width="100" height="100" onclick="change(this)">
+        <img id = "4" src="img\Thank.gif" width="100" height="100" onclick="change(this)">
+        <br>
+        <img id = "5" src="img\Thank.gif" width="100" height="100" onclick="change(this)">
+        <img id = "6" src="img\Thank.gif" width="100" height="100" onclick="change(this)">
+        <img id = "7" src="img\Thank.gif" width="100" height="100" onclick="change(this)">
+        <img id = "8" src="img\Thank.gif" width="100" height="100" onclick="change(this)">
+        <br>
+        <img id = "9" src="img\Thank.gif" width="100" height="100" onclick="change(this)">
+        <img id = "10" src="img\Thank.gif" width="100" height="100" onclick="change(this)">
+        <img id = "11" src="img\Thank.gif" width="100" height="100" onclick="change(this)">
+        <img id = "12" src="img\Thank.gif" width="100" height="100" onclick="change(this)">
+        <br>
+        <img id = "13" src="img\Thank.gif" width="100" height="100" onclick="change(this)">
+        <img id = "14" src="img\Thank.gif" width="100" height="100" onclick="change(this)">
+        <img id = "15" src="img\Thank.gif" width="100" height="100" onclick="change(this)">
+        <img id = "16" src="img\Thank.gif" width="100" height="100" onclick="change(this)">
+        <p id="result" style="font-size: xx-large;"></p>
+    </center>
+</body>
+</html>
